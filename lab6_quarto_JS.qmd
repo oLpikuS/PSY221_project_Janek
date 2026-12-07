@@ -14,7 +14,6 @@ editor_options:
   chunk_output_type: console
 ---
 
-###JK: Good work! Nothing to revise :) ###
 
 ```{r}
 #| label: load-data
@@ -96,6 +95,7 @@ summary(h1)
 ```{r}
 #| label: h1_anovas
 
+###JK: Good work! Nothing to revise :) ###
 model <- aov(self_physatt ~ cot_politics, data = h1)
 summary(model)
 
